@@ -60,6 +60,10 @@ This is the measurable core, and it's **deterministic** (not just a prompt):
 pip install -e .          # or: pip install -r requirements.txt
 ```
 
+> New to the project or on Windows? See **[docs/RUNNING.md](docs/RUNNING.md)**
+> for a clean-machine, step-by-step setup and run guide for **Windows 11** and
+> **Linux**.
+
 ### Claude API key (optional but recommended)
 Real chapter generation uses the Claude API (`claude-opus-4-8`, adaptive
 thinking, streaming).
