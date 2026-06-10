@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.env
+build/
+dist/
+# Generated novel projects live here by default
+projects/
+*.novel.json

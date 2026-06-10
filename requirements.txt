@@ -1,0 +1,3 @@
+# Core runtime dependency. The system runs without it (mock backend),
+# but real chapter generation uses the Anthropic Claude API.
+anthropic>=0.40.0

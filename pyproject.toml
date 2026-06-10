@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "novelforge"
+version = "0.1.0"
+description = "Automated novel production system that writes complete novels in a natural, human writing style."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "anthropic>=0.40.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+novelforge = "novelforge.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["novelforge*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
